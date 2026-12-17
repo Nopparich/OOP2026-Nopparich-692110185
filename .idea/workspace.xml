@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0ea3f2dc-794f-47da-b662-8fbb47600df8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/com/campus/shop/model/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/campus/shop/model/PriceChecker.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/campus/shop/app/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/campus/shop/app/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/campus/shop/app/StoreReport.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/campus/shop/app/StoreReport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/campus/shop/model/Date.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/campus/shop/model/Date.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/campus/shop/model/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/campus/shop/model/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/campus/shop/model/Shop.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/campus/shop/model/Shop.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0208766256609345" />
+      <entry key="MS500" value="2.0027530568011658" />
+      <entry key="S2" value="4.060153621712354" />
+      <entry key="S5" value="6.748356067841038" />
+      <entry key="S10" value="10.619099261052098" />
+      <entry key="S30" value="21.41802948680037" />
+      <entry key="S60" value="28.903763309158812" />
+      <entry key="M2" value="34.73617645041473" />
+      <entry key="M5" value="39.32605620697593" />
+      <entry key="M10" value="41.093567563707346" />
+      <entry key="M15" value="41.71293895439988" />
+      <entry key="M30" value="42.34824095291066" />
+      <entry key="H1" value="42.672029671532066" />
+      <entry key="H2" value="42.835487856321095" />
+      <entry key="H4" value="42.91761164414623" />
+      <entry key="D1" value="42.98625018861147" />
+      <entry key="W1" value="42.99803528955808" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9862266383411408" />
+      <entry key="MS500" value="1.9895766602038485" />
+      <entry key="S2" value="4.053423545734534" />
+      <entry key="S5" value="6.74216425178238" />
+      <entry key="S10" value="10.60266866318387" />
+      <entry key="S30" value="21.381962967608434" />
+      <entry key="S60" value="28.87274905304314" />
+      <entry key="M2" value="34.715639955926996" />
+      <entry key="M5" value="39.31630250886803" />
+      <entry key="M10" value="41.08840059187328" />
+      <entry key="M15" value="41.70942709626241" />
+      <entry key="M30" value="42.34645070803612" />
+      <entry key="H1" value="42.67112583436496" />
+      <entry key="H2" value="42.83503374185808" />
+      <entry key="H4" value="42.917384035781026" />
+      <entry key="D1" value="42.986212177153256" />
+      <entry key="W1" value="42.99802985746827" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NaLcN0CBh4XsH99z1jKoJY0IzL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/nopparithchaikul/Documents/GitHub/OOP2026-Nopparich-692110185&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0ea3f2dc-794f-47da-b662-8fbb47600df8" name="Changes" comment="" />
+      <created>1797480309419</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797480309419</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
